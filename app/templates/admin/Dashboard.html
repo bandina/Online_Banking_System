@@ -1,0 +1,23 @@
+{% extends 'admin/Admin_Base.html' %}
+
+{% block body %}
+
+<center><u>
+<h3 class="mt-5">Welcome To OBS</h3>
+</u>
+</center>
+
+<div class="d-flex justify-content-evenly ms-5 mt-5">
+  <div class="bg-success text-white p-4 text-center  rounded-4 me-2">
+    <h4>Account Holders</h4>
+    <p>{{total_account}}</p>
+  </div>
+
+  <div class="bg-primary text-white p-4 text-center  rounded-4 me-2">
+    <h4>Avaible Amount</h4>
+    <p>{{total_amount}}</p>
+  </div>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,78 @@
+{% extends 'admin/Admin_Base.html' %}
+
+
+
+{% block body %}
+<body>
+
+  <center><u>
+<h3 class="mt-5"> Create New Account</h3>
+</u>
+</center>
+    <form class="row g-3"  action="" method="post">
+        {% csrf_token %}
+  <div class="col-md-4">
+    <label for="validationDefault01" class="form-label">First name</label>
+    <input type="text" class="form-control" id="validationDefault01" name="first" required>
+  </div>
+  <div class="col-md-4">
+    <label for="validationDefault02" class="form-label">Middle name</label>
+    <input type="text" class="form-control" id="validationDefault02"   name="middle" >
+  </div>
+
+    <div class="col-md-4">
+    <label for="validationDefault02" class="form-label">Last name</label>
+    <input type="text" class="form-control" id="validationDefault02"  name="last" required>
+  </div>
+
+
+       <div class="mb-3">
+    <label for="validationDefault02" class="form-label">Mobile Number</label>
+    <input type="number" class="form-control" name="mobile" id="validationDefault02"  required>
+  </div>
+
+    <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">Email address</label>
+    <input type="email" class="form-control" id="exampleInputEmail1" name="email" aria-describedby="emailHelp">
+    <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+  </div>
+
+  <div  class="mb-3">
+     <label for="birthday">DOB:</label>
+  <input type="date" id="birthday" name="birthday">
+  </div>
+
+
+  <div class="mb-3 row">
+  <div class="col-6">
+    <label for="exampleInputPassword1" class="form-label">Password</label>
+    <input type="password" class="form-control" name="pass" id="exampleInputPassword1">
+  </div>
+
+    <div class="col-6">
+    <label for="exampleInputPassword1" class="form-label"> Conform Password</label>
+    <input type="password" class="form-control" name="conf" id="exampleInputPassword1">
+  </div>
+  </div>
+
+
+
+  <div class="mb-3">
+  <label for="exampleFormControlTextarea1" class="form-label">Address</label>
+  <textarea class="form-control" name="add" id="exampleFormControlTextarea1" rows="3"></textarea>
+</div>
+
+     <div class="mb-3">
+    <label for="validationDefault02" class="form-label">Deposist Number</label>
+    <input type="number" class="form-control"  name="Dep" id="validationDefault02" required>
+  </div>
+
+
+
+<div class="text-center">
+<button class="btn btn-primary " type="submit" name="submit">Create</button>
+</div> 
+  </form>
+
+  {% endblock %}
+    

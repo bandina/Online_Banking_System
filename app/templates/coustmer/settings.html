@@ -1,0 +1,55 @@
+{% extends 'coustmer/Customer_Base.html' %}
+
+
+
+{% block body %}
+
+
+  <center><u>
+<h3 class="mt-5">Amount Transfer</h3>
+</u>
+</center>
+
+    <form class="row g-3"  action="" method="post" enctype="multipart/form-data">
+        {% csrf_token %}
+
+          <div class=" " >
+      <label for="validationDefault01" class="form-label">Account Number</label>
+       <input name="account_no" type="text"  class="form-control" id="validationDefault01"  required>
+
+    </div>
+
+    <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">Email address</label>
+    <input type="email" class="form-control" id="exampleInputEmail1" name="email" aria-describedby="emailHelp">
+   
+  </div>
+
+
+  <div class="mb-3 row">
+  <div class="mb-3">
+    <label for="exampleInputPassword1" class="form-label">Password</label>
+    <input type="password" class="form-control" name="pass" id="exampleInputPassword1">
+  </div>
+  </div>
+
+       <div class="mb-3 row">
+    <label for="validationDefault02" class="form-label">Profile</label>
+    <input type="file" maxlength="12" class="form-control" name="profile" id="validationDefault02"  >
+    </div>
+  
+
+
+
+
+
+
+
+
+<div class="text-center">
+<button class="btn btn-success " type="submit" name="submit">Submit</button>
+</div>  
+</form>
+
+
+  {% endblock %}

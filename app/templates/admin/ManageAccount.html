@@ -1,0 +1,64 @@
+{% extends 'admin/Admin_Base.html' %}
+
+
+
+{% block body %}
+
+
+  <center><u>
+<h3 class="mt-5"> Manage Your  Account</h3>
+</u>
+</center>
+
+    <form class="row g-3"  action="" method="post">
+        {% csrf_token %}
+
+    <div >
+      <label for="validationDefault01" class="form-label">Registration Number</label>
+       <input  name="account_no" type="text" class="form-control" id="validationDefault01" >
+
+    </div>
+  <div class="col-md-4">
+    <label for="validationDefault01" class="form-label">First name</label>
+    <input type="text" class="form-control" id="validationDefault01" name="first">
+  </div>
+  <div class="col-md-4">
+    <label for="validationDefault02" class="form-label">Middle name</label>
+    <input type="text" class="form-control"  id="validationDefault02"   name="middle" >
+  </div>
+
+    <div class="col-md-4">
+    <label for="validationDefault02" class="form-label">Last name</label>
+    <input type="text" class="form-control"  id="validationDefault02"  name="last" >
+  </div>
+
+
+       <div class="mb-3">
+    <label for="validationDefault02" class="form-label">Mobile Number</label>
+    <input type="number" maxlength="12"  class="form-control" name="mobile" id="validationDefault02"  >
+  </div>
+
+
+
+
+
+
+
+
+  <div class="mb-3">
+  <label for="exampleFormControlTextarea1" class="form-label">Address</label>
+  <textarea class="form-control" name="add"  id="exampleFormControlTextarea1" rows="3"></textarea>
+</div>
+
+
+
+
+<div class="text-center">
+<button class="btn btn-success " type="submit" name="update">Update</button>
+<button class="btn btn-danger" name="delete" type="submit" >De-Activate</button>
+<button class="btn btn-primary" name="activate" type="submit" >Activate</button>
+</div> 
+  </form>
+
+
+  {% endblock %}

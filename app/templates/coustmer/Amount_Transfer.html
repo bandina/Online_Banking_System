@@ -1,0 +1,56 @@
+{% extends 'coustmer/Customer_Base.html' %}
+
+
+
+{% block body %}
+
+
+  <center><u>
+<h3 class="mt-5">Amount Transfer</h3>
+</u>
+</center>
+
+    <form class="row g-3"  action="" method="post">
+        {% csrf_token %}
+
+          <div class=" " >
+      <label for="validationDefault01" class="form-label">Account Number</label>
+       <input maxlength="12" type="text" readonly class="form-control" id="validationDefault01" value="{{customer_info.Acc_No}}" required>
+
+    </div>
+
+    <div class=" " >
+      <label for="validationDefault01" class="form-label">Transfer Account Number</label>
+       <input name="TransferAccount_Number"  type="text" class="form-control" id="validationDefault01"  required>
+
+    </div>
+
+
+        <div class=" " >
+      <label for="validationDefault01" class="form-label">Transfer Account Holder Name</label>
+       <input maxlength="12" type="text" class="form-control" name="holder_name" id="validationDefault01"  required>
+
+    </div>
+    
+
+
+
+       <div class="col-mb-4-md-3">
+    <label for="validationDefault02" class="form-label">Amount</label>
+    <input type="number" maxlength="12" class="form-control" name="amount" id="validationDefault02"   required>
+  </div>
+
+
+
+
+
+
+
+
+<div class="text-center">
+<button class="btn btn-success " type="submit" name="submit">Submit</button>
+</div>  
+</form>
+
+
+  {% endblock %}

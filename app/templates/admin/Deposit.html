@@ -1,0 +1,43 @@
+{% extends 'admin/Admin_Base.html' %}
+
+
+
+{% block body %}
+
+
+  <center><u>
+<h3 class="mt-5">Deposit Amount</h3>
+</u>
+</center>
+
+    <form class="row g-3"  action="" method="post">
+        {% csrf_token %}
+
+    <div class=" " >
+      <label for="validationDefault01" class="form-label">Account Number</label>
+       <input  name="account_no" type="text" class="form-control" id="validationDefault01"  required>
+
+    </div>
+    
+
+
+
+       <div class="col-mb-4-md-3">
+    <label for="validationDefault02" class="form-label">Deposit Amount</label>
+    <input type="number"  name="Dep" class="form-control" name="mobile" id="validationDefault02"  required>
+  </div>
+
+
+
+
+
+
+
+
+<div class="text-center">
+<button class="btn btn-primary " type="submit" name="submit">Submit</button>
+</div>  
+</form>
+
+
+  {% endblock %}

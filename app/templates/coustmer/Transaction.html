@@ -1,0 +1,46 @@
+{% extends 'coustmer/Customer_Base.html' %}
+
+{% block body %}
+
+<center><u>
+<h3 class="mt-5">Transcations History</h3>
+</u>
+</center>
+
+<table class="table">
+  <thead>
+    <tr >
+      <th scope="col">Transcations Id</th>
+      <th scope="col">Transcations Status</th>
+      <th scope="col">Account Id</th>
+      <th scope="col">Amount</th>
+      <th scope="col">Date/Time</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for x in filter_Transaction_details %}
+    {% if customer_info.Acc_No == x.From_ID %}
+    <tr class="table-danger">
+      <th scope="row">{{x.TID}}</th>
+      <td>Debit</td>
+      <td>{{x.To_ID}}</td>
+      <td>{{x.T_Amount}}</td>
+      <td>{{x.T_Date_Time}}</td>
+    </tr>
+    {%else  %}
+    <tr class="table-success">
+      <th scope="row">{{x.TID}}</th>
+      <td>Credit</td>
+      <td>{{x.From_ID}}</td>
+      <td>{{x.T_Amount}}</td>
+      <td>{{x.T_Date_Time}}</td>
+    </tr>
+
+
+    {% endif %}
+    {% endfor %}
+
+  </tbody>
+</table>
+
+{% endblock %}
