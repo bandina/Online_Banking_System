@@ -24,11 +24,11 @@ SECRET_KEY = 'django-insecure-i0(!n=_^)ynd_j!d%-u0%l%+9nd(i#qdxq7vkejhe61-s2e%#k
 
 # SECURITY WARNING: don't run with debug turned on in production!
 ALLOWED_HOSTS = [
+    "onlinebankingsystem-eight.vercel.app",
     "onlinebanking-virid.vercel.app",
     "localhost",
     "127.0.0.1",
 ]
-
 DEBUG = False
 
 
